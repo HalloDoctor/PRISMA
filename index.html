@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#08081a">
+<meta name="robots" content="noindex,nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest" crossorigin="use-credentials">
+<link rel="icon" href="assets/icon-192.png">
+<title>PRISMA</title>
+<style>
+@font-face{font-family:'Inter';font-weight:500;src:url(fonts/Inter-Medium.otf)}
+@font-face{font-family:'Inter';font-weight:600;src:url(fonts/Inter-SemiBold.otf)}
+@font-face{font-family:'Inter';font-weight:700;src:url(fonts/Inter-Bold.otf)}
+html,body{margin:0;height:100%;background:#08081a;overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none}
+#game{position:fixed;inset:0;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#rotate{display:none;position:fixed;inset:0;background:#08081a;color:#e6ebff;font:600 20px Inter,sans-serif;align-items:center;justify-content:center;text-align:center;padding:24px}
+@media (orientation:portrait){#rotate{display:flex}}
+</style>
+</head>
+<body>
+<div id="game"></div>
+<div id="rotate">Bitte das Handy quer halten.</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
